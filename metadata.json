@@ -1,0 +1,6 @@
+{
+  "name": "PitBall",
+  "description": "Uma simulação de combate em tempo real entre bolinhas com habilidades únicas, pontos de vida e física de colisão avançada.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
